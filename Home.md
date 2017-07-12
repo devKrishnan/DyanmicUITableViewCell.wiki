@@ -8,3 +8,4 @@ one set of cells are designed from storyboard and the other is created using pro
 Thanks:
 
 https://medium.com/@satindersingh71/self-sizing-table-view-cells-programmatically-b0e82a20f264
+https://www.appcoda.com/self-sizing-cells/
