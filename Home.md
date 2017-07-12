@@ -1,6 +1,5 @@
+![](https://user-images.githubusercontent.com/3023308/28130021-3261d822-6753-11e7-8063-8e7f64f13764.png)
 
-
-https://user-images.githubusercontent.com/3023308/28130021-3261d822-6753-11e7-8063-8e7f64f13764.png
 
 Demonstration of dynamic height of uitableviewcell using rowheight, estimatedrowheight with autolayout.
 
